@@ -30,16 +30,8 @@
 ## 💡 Interests
 
 - Frontend Design (HTML/CSS/JavaScript)  
-- Mental Health + Tech  
 - Creative AI Projects  
 - Open Source Collaboration  
-
-
-
-## 📊 GitHub Stats
-
-![Mishal's GitHub Stats](https://github-readme-stats.vercel.app/api?username=Mishalkhan07&show_icons=true&theme=radical)
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Mishalkhan07&layout=compact&theme=radical)
 
 
 
